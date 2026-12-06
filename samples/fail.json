@@ -1,0 +1,57 @@
+{
+  "contract": "BrokenVault",
+  "erc1967": [
+    {
+      "label": "eip1967.proxy.implementation",
+      "stated": "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbd"
+    }
+  ],
+  "namespaces": [
+    {
+      "id": "example.main",
+      "stated": "0x4d6f6459a8116f426ee9646e6bb584f3420ee101f73692745698315c05494f00",
+      "annotation": "erc7201:example.main"
+    },
+    {
+      "id": "example.nom1",
+      "stated": "0xa775b80005da3c08084edec131e56047c7860e2f72034abaddc7891267603500",
+      "annotation": "erc7201:example.nom1"
+    },
+    {
+      "id": "example.nomask",
+      "stated": "0x29d57ab7b2b569c8a08cb841c768f0cb1e345b518bdd83cdfb485e52be54ddea",
+      "annotation": "erc7201:example.nomask"
+    },
+    {
+      "id": "example.ns15",
+      "stated": "0x756a3864c96fde4eb9fef94d72fcb85afed6f2deff145b82357fb727bd49d400",
+      "annotation": "erc7201:example.ns15"
+    },
+    {
+      "id": "example.ns78",
+      "stated": "0xdcc9e3dae54448db494430b3a3b2112662fdd4701d6a528b81137e7cb0f5f700",
+      "annotation": "erc7201:example.ns78"
+    },
+    {
+      "id": "example.badann",
+      "stated": "0xb3e0ce254dc72c98247f2654d3ee08d6ac392d40ff6f8c6dc8c4791281d3f500",
+      "annotation": "erc7201:example.other"
+    },
+    {
+      "id": "example main",
+      "stated": "0xc070a16539cc8d15c489ba5fd1dc91a3c72a46c1787b3b060531e2b040a8a300",
+      "annotation": "erc7201:example main"
+    },
+    {
+      "id": "example.dup",
+      "stated": "0x8419cf2f01b5555a59feb29191b693df240bc42d87a309036f1771c6546cec00",
+      "annotation": "erc7201:example.dup"
+    },
+    {
+      "id": "example.dup",
+      "stated": "0x8419cf2f01b5555a59feb29191b693df240bc42d87a309036f1771c6546cec00",
+      "annotation": "erc7201:example.dup"
+    }
+  ],
+  "layout_at": "0x183a6125c38840424c4a85fa12bab2ab606c4b6d0e7cc73c0c06ba5300eab500"
+}
