@@ -1,0 +1,49 @@
+{
+  "contract": "SyntheticVault",
+  "erc1967": [
+    {
+      "label": "eip1967.proxy.implementation",
+      "stated": "0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc"
+    },
+    {
+      "label": "eip1967.proxy.beacon",
+      "stated": "0xa3f0ad74e5423aebfd80d3ef4346578335a9a72aeaee59ff6cb3582b35133d50"
+    },
+    {
+      "label": "eip1967.proxy.admin",
+      "stated": "0xb53127684a568b3173ae13b9f8a6016e243e63b6e8ee1178d6a717850b5d6103"
+    }
+  ],
+  "namespaces": [
+    {
+      "id": "example.main",
+      "stated": "0x183a6125c38840424c4a85fa12bab2ab606c4b6d0e7cc73c0c06ba5300eab500",
+      "annotation": "erc7201:example.main"
+    },
+    {
+      "id": "openzeppelin.storage.Ownable",
+      "stated": "0x9016d09d72d40fdae2fd8ceac6b6234c7706214fd39c1cd1e609a0528c199300",
+      "annotation": "erc7201:openzeppelin.storage.Ownable"
+    },
+    {
+      "id": "openzeppelin.storage.Initializable",
+      "stated": "0xf0c57e16840df040f15088dc2f81fe391c3923bec73e23a9662efc9c229c6a00",
+      "annotation": "erc7201:openzeppelin.storage.Initializable"
+    },
+    {
+      "id": "openzeppelin.storage.ReentrancyGuard",
+      "stated": "0x9b779b17422d0df92223018b32b4d1fa46e071723d6817e2486d003becc55f00",
+      "annotation": "erc7201:openzeppelin.storage.ReentrancyGuard"
+    },
+    {
+      "id": "example.ns15",
+      "stated": "0x328ee25326c3ebe3f9905b1a22261d22daeda5a0557e5524036fc10eff807d00",
+      "annotation": "erc7201:example.ns15"
+    },
+    {
+      "id": "example.ns78",
+      "stated": "0x38a40b892e9f976df6eb233878d559437f95935ad7939ea77fd772644c647800",
+      "annotation": "erc7201:example.ns78"
+    }
+  ]
+}
