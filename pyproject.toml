@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "namespace-slot-check"
+version = "0.1.0"
+description = "Check synthetic upgradeable-contract storage namespace constants."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["ethereum", "solidity", "storage", "erc-7201", "validation"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Software Development :: Testing"]
+dependencies = []
+
+[project.scripts]
+namespace-slot-check = "namespace_slot_check:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/namespace-slot-check"
+Repository = "https://github.com/bde-labs/namespace-slot-check"
+Issues = "https://github.com/bde-labs/namespace-slot-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["namespace_slot_check*"]
